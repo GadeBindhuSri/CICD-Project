@@ -22,7 +22,7 @@ services:
       
       # --- CORS Configuration ---
       # Use the public IP or domain of your EC2 instance here
-      - CORS_ALLOWEDORIGIN=http://34.235.114.7
+      - CORS_ALLOWEDORIGIN=http://18.215.151.38
     depends_on:
       - db
 

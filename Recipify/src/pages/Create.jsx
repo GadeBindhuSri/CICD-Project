@@ -64,6 +64,7 @@ function Create() {
         }
 
         const data = await response.json();
+        console.log(data);
         resultDiv.textContent = data.generatedText;
     } catch(err)
     {
